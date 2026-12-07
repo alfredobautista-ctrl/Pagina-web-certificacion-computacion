@@ -4,14 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ABL RECORDS MEXICO | Sello Discográfico</title>
-  <!-- Favicon SVG -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23111827' stroke='%236ee7b7' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2338bdf8' stroke-width='1.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23ef4444'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23ffffff'/%3E%3C/svg%3E">
-  <!-- Enlace al archivo CSS separado -->
-  <link rel="stylesheet" href="styles.css">
+  
+  <link rel="stylesheet" href="web.CSS">
 </head>
 <body>
 
-  <!-- ================= PANTALLA DE ACCESO (LOGIN) ================= -->
   <section id="login-screen" class="login-screen">
     <div class="login-card">
       <div class="login-logo">💿</div>
@@ -22,7 +20,7 @@
       <form id="login-form">
         <div class="input-group">
           <label for="login-email">Correo electrónico</label>
-          <input type="email" id="login-email" placeholder="Bala030906hmctpla5@bggem.mx" required>
+          <input type="email" id="login-email" placeholder="12345678" required>
         </div>
         <div class="input-group">
           <label for="login-password">Contraseña</label>
@@ -33,11 +31,7 @@
       </form>
     </div>
   </section>
-
-  <!-- ================= APLICACIÓN PRINCIPAL ================= -->
   <div id="app-container" class="hidden">
-
-    <!-- MENÚ PRINCIPAL Y SUBMENÚS -->
     <header class="navbar">
       <div class="nav-brand">
         <span class="vinyl-spin">💿</span>
@@ -68,21 +62,61 @@
           </div>
         </div>
 
+        <div class="dropdown">
+          <button class="nav-link" id="btn-nav-sec" onclick="goToPage('secondary')">Página Terciaria ▾</button>
+          <div class="dropdown-content">
+            <a href="#audio-section" onclick="navigateToSection('secondary', 'audio-section')">Música y Audio</a>
+            <a href="#galeria-8" onclick="navigateToSection('secondary', 'galeria-8')">Galería (8 Imágenes)</a>
+            <a href="#videos-section" onclick="navigateToSection('secondary', 'videos-section')">Videos (IA y YouTube)</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="nav-link" id="btn-nav-sec" onclick="goToPage('secondary')">Página cuarta ▾</button>
+          <div class="dropdown-content">
+            <a href="#audio-section" onclick="navigateToSection('secondary', 'audio-section')">Música y Audio</a>
+            <a href="#galeria-8" onclick="navigateToSection('secondary', 'galeria-8')">Galería (8 Imágenes)</a>
+            <a href="#videos-section" onclick="navigateToSection('secondary', 'videos-section')">Videos (IA y YouTube)</a>
+          </div>
+
+          <div class="dropdown">
+          <button class="nav-link" id="btn-nav-sec" onclick="goToPage('secondary')">Página Quinta ▾</button>
+          <div class="dropdown-content">
+            <a href="#audio-section" onclick="navigateToSection('secondary', 'audio-section')">Música y Audio</a>
+            <a href="#galeria-8" onclick="navigateToSection('secondary', 'galeria-8')">Galería (8 Imágenes)</a>
+            <a href="#videos-section" onclick="navigateToSection('secondary', 'videos-section')">Videos (IA y YouTube)</a>
+          </div>
+        </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
         <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
       </nav>
     </header>
 
-    <!-- BARRA FLOTANTE DE RETROCESO / AVANCE -->
+   
     <div class="page-controls">
       <button id="btn-prev" class="ctrl-btn" onclick="prevPage()">← Retroceder</button>
       <button class="ctrl-btn home-btn" onclick="goToPage('main')">🏠 Principal</button>
       <button id="btn-next" class="ctrl-btn" onclick="nextPage()">Avanzar →</button>
     </div>
 
-    <!-- ================= PÁGINA PRINCIPAL (PASTEL VERDE Y AZUL) ================= -->
+  
     <main id="page-main" class="page page-main active-page">
 
-      <!-- HERO -->
+      
       <section id="inicio-hero" class="hero-section">
         <div class="hero-content">
           <span class="pill-tag">Sello Discográfico Independiente • México</span>
@@ -152,7 +186,6 @@
         </div>
       </section>
 
-      <!-- REDES SOCIALES -->
       <section id="redes" class="card-section">
         <div class="section-header">
           <h2>🌐 Redes Sociales Oficiales</h2>
@@ -177,7 +210,6 @@
         </div>
       </section>
 
-      <!-- FORMULARIO DE CONTACTO -->
       <section id="contacto" class="card-section">
         <div class="section-header">
           <h2>📩 Contacto Directo</h2>
@@ -208,7 +240,7 @@
       </section>
     </main>
 
-    <!-- ================= PÁGINA SECUNDARIA (DEGRADADO ROJO + NIEVE) ================= -->
+    
     <main id="page-secondary" class="page page-secondary">
       <!-- Contenedor de copos de nieve -->
       <div id="snow-container" class="snow-container"></div>
@@ -220,12 +252,12 @@
         <button id="toggle-snow" class="btn-snow" onclick="toggleSnow()">❄️ Pausar / Activar Nieve</button>
       </div>
 
-      <!-- SECCIÓN DE AUDIO MULTI-GÉNERO -->
+      
       <section id="audio-section" class="red-card">
-        <h2>🎵 Reproductor y Catálogo Multi-Género</h2>
+        <h2> Reproductor y Catálogo Multi-Género</h2>
         <p class="red-sub">Escucha pistas de Siddhartha, Vicente Fernández, Kenia Os, Gera MX, Porta, Cartel de Santa, Salsa, Cumbia y más, o sube tu propio audio.</p>
 
-        <!-- Filtros por género -->
+        
         <div class="genre-filters" id="genre-filters">
           <button class="filter-btn active" onclick="filterSongs('Todos', this)">Todos</button>
           <button class="filter-btn" onclick="filterSongs('Indie / Rock', this)">Indie / Rock</button>
@@ -237,7 +269,7 @@
           <button class="filter-btn" onclick="filterSongs('Otros', this)">Otros Géneros</button>
         </div>
 
-        <!-- Reproductor actual -->
+       
         <div class="player-box">
           <div class="now-playing">
             <strong id="track-title">Selecciona una canción</strong>
@@ -252,10 +284,10 @@
           <audio id="local-audio-player" controls class="hidden"></audio>
         </div>
 
-        <!-- Lista de canciones -->
+        
         <div id="playlist-grid" class="playlist-grid"></div>
 
-        <!-- Subir audio propio -->
+        
         <div class="upload-audio">
           <h3>➕ Agregar tu propio audio (.mp3, .wav, .ogg)</h3>
           <div class="upload-row">
@@ -267,7 +299,7 @@
         </div>
       </section>
 
-      <!-- GALERÍA DE 8 IMÁGENES -->
+     
       <section id="galeria-8" class="red-card">
         <h2>🖼️ Galería del Sello (8 Imágenes)</h2>
         <div class="gallery-8-grid">
@@ -282,7 +314,7 @@
         </div>
       </section>
 
-      <!-- SECCIÓN DE 2 VIDEOS (IA Y YOUTUBE) -->
+    
       <section id="videos-section" class="red-card">
         <h2>🎬 Videos: Generado por IA y YouTube</h2>
         <div class="videos-grid">
@@ -297,7 +329,7 @@
             </div>
           </div>
 
-          <!-- Video 2: YouTube -->
+       
           <div class="video-box">
             <h3>📺 Video Oficial de YouTube</h3>
             <iframe
@@ -314,12 +346,12 @@
       </section>
     </main>
 
-    <!-- LIGHTBOX PARA IMÁGENES -->
+    
     <div id="lightbox" class="lightbox hidden" onclick="closeLightbox()">
       <img id="lightbox-img" src="" alt="Vista ampliada">
     </div>
 
-    <!-- ================= ASISTENTE DE IA FUNCIONAL ================= -->
+    
     <button class="ai-fab" onclick="toggleAI()" title="Asistente IA">🤖 IA</button>
 
     <aside id="ai-panel" class="ai-panel hidden">
@@ -338,7 +370,7 @@
 
   </div>
 
-  <!-- ================= LÓGICA JAVASCRIPT ================= -->
+  
   <script>
     // 1. LOGIN
     const VALID_EMAIL = "Bala030906hmctpla5@bggem.mx";
